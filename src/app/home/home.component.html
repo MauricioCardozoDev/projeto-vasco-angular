@@ -1,0 +1,80 @@
+<section>
+  <div class="edicao-botao">
+    <a routerLink="/socios" class="botao">Seja sócio</a>
+  </div>
+</section>
+
+<section>
+  <div class="linha-principal">
+    <div class="menu-coluna">
+      <p class="menu" >História</p>
+      <p class="menu" >Torcida</p>
+      <a class="menu" routerLink="/estadio">Estádio</a>
+    </div>
+
+    <img class="cruz-de-malta" src="https://i.imgur.com/l5lb6kN.png" alt="cruz de malta">
+
+    <div class="menu-coluna">
+      <p class="menu" >Títulos</p>
+      <a class="menu" href="https://vasco.com.br/futebol-elenco-profissional/" target="_blank">Elenco</a>
+      <a class="menu" href="https://vasco.com.br/" target="_blank">Site Oficial</a>
+    </div>
+  </div>
+</section>
+
+<!-- USO DO *ngIf (diretiva requisito) -->
+<div *ngIf="mostrarDetalhes" class="detalhes-container">
+  <section>
+    <div class="texto-conteudo">
+      <h3 class="titulos">História</h3>
+      <p>
+        O Vasco da Gama foi fundado em 1898 como clube de remo e se destacou por aceitar jogadores de todas as
+        origens sociais e raciais, o que foi revolucionário na época. O clube se tornou símbolo de resistência
+        contra o racismo e a exclusão social no esporte, especialmente após a "Resposta Histórica" de 1924,
+        quando recusou-se a excluir atletas negros para entrar em uma liga formada pelos rivais. Ao longo de sua
+        história, conquistou diversos títulos importantes, incluindo a Libertadores da América em 1998 e vários
+        Campeonatos Brasileiros.
+      </p>
+    </div>
+
+    <div class="texto-conteudo">
+      <h3 class="titulos">Torcida</h3>
+      <p>
+        Uma pesquisa recente da AtlasIntel posicionou a torcida vascaína como a 5ª maior do Brasil, com cerca de
+        14,1 milhões de torcedores.
+        <br><br>
+        A torcida demonstra sua paixão especialmente no Estádio de São Januário, construído com o apoio
+        financeiro dos próprios torcedores. A atmosfera no "Caldeirão" é um dos maiores trunfos do clube.
+        <br><br>
+      </p>
+      
+      <ul>
+        <strong>Torcidas organizadas</strong><br>
+        As organizadas do Vasco são conhecidas pela sua atuação vibrante e, em alguns momentos, polêmica:
+        <br><br>
+        <li>Força Jovem do Vasco (FJV):</li> A maior torcida organizada do Vasco. Fundada em 1970, ficou
+        conhecida por seu mascote, o Eddie the Head da banda de heavy metal Iron Maiden. A FJV realiza ações
+        sociais e já passou por punições, mas recentemente teve autorização para retornar aos estádios.
+        <br><br>
+        <li>Ira Jovem Vasco (IJV):</li> Outra torcida organizada com forte presença e atuação. <br><br>
+        <li>Torcida Organizada do Vasco (TOV):</li> Considerada a torcida organizada mais antiga em atividade no
+        Brasil, fundada em 1944.
+      </ul>
+    </div>
+  </section>
+
+  <h3 class="titulos">Títulos</h3>
+  <!-- USO DO *ngFor (diretiva requisito) -->
+  <div class="galeria">
+    <div *ngFor="let titulo of titulos">
+      <img [src]="titulo.imagem" class="trofeu-imagem" alt="imagem" />
+      <p class="detalhes-titulos">{{ titulo.nome }}</p>
+      <p class="detalhes-titulos">{{ titulo.anos }}</p>
+    </div>
+  </div>
+</div>
+
+<!-- Mensagem quando detalhes estão escondidos -->
+<div *ngIf="!mostrarDetalhes" class="mensagem-oculta">
+  <p>⚽ Clique em História, Torcida ou Títulos para ver o conteúdo! ⚽</p>
+</div>

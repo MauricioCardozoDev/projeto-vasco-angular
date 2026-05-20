@@ -1,1 +1,37 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: black;
+}
+
+/* Estilos globais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Garantir que todos os textos principais sejam brancos */
+p, h1, h2, h3, h4, li, ul, strong, b, label, .texto-conteudo, .titulos, .detalhes-titulos {
+  color: white;
+}
+
+/* Links */
+a {
+  color: white;
+  text-decoration: none;
+}
+
+a:hover {
+  color: rgb(163, 118, 5);
+}

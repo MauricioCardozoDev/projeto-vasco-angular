@@ -1,0 +1,39 @@
+<div>
+  <img class="cruz-de-malta" src="https://i.imgur.com/Q3m8tTg.jpeg" alt="cruz de malta">
+</div>
+
+<div class="caixa-formulario">
+  <h2>{{ tituloFormulario }}</h2>
+  
+  <form (ngSubmit)="cadastrarSocio()">
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" placeholder="Digite seu nome" [(ngModel)]="novoSocio.nome" name="nome" required>
+
+    <label for="telefone">Telefone:</label>
+    <input type="tel" id="telefone" placeholder="Digite seu telefone" [(ngModel)]="novoSocio.telefone" name="telefone" required>
+
+    <label for="endereco">Endereço:</label>
+    <input type="text" id="endereco" placeholder="Digite seu endereço" [(ngModel)]="novoSocio.endereco" name="endereco" required>
+    
+    <br><br><br>
+    <button type="submit" class="botao">Enviar</button>
+  </form>
+</div>
+
+<div *ngIf="mostrarMensagem" class="mensagem-sucesso">
+  <p>{{ mensagemSucesso }}</p>
+</div>
+
+<div class="lista-socios" *ngIf="sociosCadastrados.length > 0">
+  <h3>📋 Sócios Cadastrados ({{ sociosCadastrados.length }})</h3>
+  <div class="card-socio" *ngFor="let socio of sociosCadastrados; let i = index">
+    <p><strong>#{{ i + 1 }}</strong></p>
+    <p><strong>Nome:</strong> {{ socio.nome }}</p>
+    <p><strong>Telefone:</strong> {{ socio.telefone }}</p>
+    <p><strong>Endereço:</strong> {{ socio.endereco }}</p>
+  </div>
+</div>
+
+<div class="navegacao">
+  <a routerLink="/home" class="pagina-principal">← Voltar para Home</a>
+</div>

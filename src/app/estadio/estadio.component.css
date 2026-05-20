@@ -1,0 +1,98 @@
+body {
+  background-color: black;
+  color: white;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.sao-januario {
+  width: 260px;
+  height: auto;
+  display: flex;
+  margin: 20px auto;
+  background-color: black;
+}
+
+.linha-principal {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  margin: auto;
+}
+
+.texto-conteudo {
+  font-size: 20px;
+  text-align: justify;
+  line-height: 1.6;
+  margin: 20px;
+}
+
+.titulos {
+  font-size: 30px;
+  text-align: center;
+  margin: 20px;
+  font-weight: bold;
+}
+
+.cabecalho-tabela {
+  background-color: white;
+  color: black;
+  font-size: 18px;
+  padding: 15px;
+  font-weight: bold;
+}
+
+.espacamento-tabela {
+  padding: 30px;
+  border: 5px solid white;
+}
+
+.tabela-estadio {
+  width: 80%;
+  margin: 40px auto;
+  border-collapse: collapse;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+  text-align: center;
+}
+
+.pagina-principal {
+  color: white;
+  font-size: 20px;
+  display: flex;
+  text-decoration: none;
+}
+
+.pagina-principal:hover {
+  cursor: pointer;
+  transform: scale(1.2);
+  color: rgb(163, 118, 5);
+}
+
+.navegacao {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.botao-tabela {
+  background-color: white;
+  color: black;
+  font-size: 16px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  border-radius: 10px;
+  margin: 20px auto;
+  display: block;
+  border: none;
+}
+
+.botao-tabela:hover {
+  background-color: rgb(163, 118, 5);
+  color: white;
+}

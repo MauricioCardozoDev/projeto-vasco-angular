@@ -1,0 +1,41 @@
+<section>
+  <div class="linha-principal">
+    <img class="sao-januario" src="https://i.imgur.com/HMVFArt.jpeg" alt="sao-januario">
+  </div>
+</section>
+
+<section>
+  <div class="texto-conteudo">
+    <h3 class="titulos">{{ nomeEstadio }}</h3>
+    <p>São Januário é o estádio do Vasco da Gama, inaugurado em 1927, que se tornou um símbolo de resistência e
+      inclusão no futebol brasileiro.
+      Construído após campanha de arrecadação de sócios e torcedores portugueses, foi o primeiro estádio do
+      Brasil com iluminação para jogos noturnos.
+      <br>Além do esporte, teve importância histórica como palco para o comício de Getúlio Vargas em 1940,
+      onde foi anunciada a CLT, e para jogos da Seleção Brasileira até a construção do Maracanã.
+    </p>
+  </div>
+</section>
+
+<br><br><br>
+
+<button class="botao-tabela" (click)="alternarTabela()">
+  {{ exibirTabela ? 'Ocultar' : 'Exibir' }} Tabela do Estádio
+</button>
+
+<div *ngIf="exibirTabela">
+  <table class="tabela-estadio">
+    <tr>
+      <th class="cabecalho-tabela">Atributo</th>
+      <th class="cabecalho-tabela">Informação</th>
+    </tr>
+    <tr *ngFor="let item of infoEstadio">
+      <td class="espacamento-tabela">{{ item.campo }}</td>
+      <td class="espacamento-tabela">{{ item.valor }}</td>
+    </tr>
+  </table>
+</div>
+
+<div class="navegacao">
+  <a routerLink="/home" class="pagina-principal">← Voltar para Home</a>
+</div>
